@@ -1,8 +1,11 @@
 ﻿#include <chrono>
 #include <format>
+#include <windows.h>
 #include "LOGGER.h"
 
 int main() {
+	ShowWindow(GetConsoleWindow(), SW_HIDE);
+
 	static const std::string path = "C://TimeLogs";
 	static const std::string file = "times.log";
 	static mytool::LOGGER logger(path, file);

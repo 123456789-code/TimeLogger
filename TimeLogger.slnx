@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="TimeLogger.vcxproj" />
+  <Project Path="TimeLogger.vcxproj" Id="8c390330-f90b-490c-99ee-bd646a40b116" />
 </Solution>
